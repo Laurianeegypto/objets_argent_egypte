@@ -1,0 +1,34 @@
+# Prompt – Structuration d'une notice archéologique de corpus
+
+## Contexte
+
+Dans le cadre de mon mémoire de Master 2, je travaille sur un corpus d'objets principalement réalisés en argent, ou contenant de l'argent, provenant de contextes archéologiques égyptiens, qui peuvent être connus ou inconnus. Je souhaite structurer une sélection de notices descriptives afin de constituer un exemplier documentaire homogène non exhaustif.
+
+## Instructions
+
+À partir des fiches documentaires fournies, organise les informations dans les rubriques suivantes :
+
+1. Identifiant de l'objet
+2. Désignation
+3. Personnage ou anthroponyme associé
+4. Datation
+5. Provenance
+6. Matériaux
+7. Dimensions
+8. Lieu de conservation
+9. Numéro d'inventaire
+10. Description
+11. Inscriptions
+12. Bibliographie
+
+## Contraintes
+
+- Si des informations sont manquantes ou absentes, n'ajoute pas.
+- Ne formule aucune hypothèse qui ne figure pas dans les documents fournis.
+- Garde les hypothèses émises au conditionnel et distingue les observations descriptives des interprétations.
+- A propos des inscriptions, translittérations et traductions, tiens-t'en à ce que la notice précise.
+- Conserve les références bibliographiques et les informations de consultation. N'en ajoute pas d'autres
+- Signale les rubriques pour lesquelles les informations sont manquantes.
+- aucune autre photo que celle(s) présente(s) sur les fiches.
+
+Présente le résultat sous forme de notice structurée, dans un français scientifique et concis.
