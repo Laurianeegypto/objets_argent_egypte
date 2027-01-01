@@ -1,5 +1,6 @@
 <p align="justify">
-<title> Journal de bord </title> 
+## Journal de bord 
+Détail des étapes suivies dans le cadre de l'évaluation du cours d'Antiquités numériques.
 
 ## Septembre 2025 – Décembre 2026
 Constitution du corpus du mémoire. Création de fiches standardisées sur Word présentant les objets sélectionnés.
