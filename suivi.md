@@ -1,5 +1,6 @@
 <p align="justify">
-## Journal de bord 
+  
+## Journal de bord
 Détail des étapes suivies dans le cadre de l'évaluation du cours d'Antiquités numériques.
 
 ## Septembre 2025 – Décembre 2026
