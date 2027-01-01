@@ -1,5 +1,5 @@
 <p align="justify">
-## Journal de bord
+<title> Journal de bord </title> 
 
 ## Septembre 2025 – Décembre 2026
 Constitution du corpus du mémoire. Création de fiches standardisées sur Word présentant les objets sélectionnés.
