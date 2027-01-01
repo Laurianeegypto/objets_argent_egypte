@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="null" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-stylesheet type="text/css" href="null"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Notice archéologique F3 – Trompette</title>
+      </titleStmt>
+      <publicationStmt>
+        <p>Document de travail réalisé dans le cadre d'un mémoire de Master 2.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Fiche documentaire F3, pages 121-122.</p>
+      </sourceDesc>
+    </fileDesc>
+  <xenoData><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:as="http://www.w3.org/ns/activitystreams#" xmlns:cwrc="http://sparql.cwrc.ca/ontologies/cwrc#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:geo="http://www.geonames.org/ontology#" xmlns:oa="http://www.w3.org/ns/oa#" xmlns:schema="http://schema.org/" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" xmlns:fabio="https://purl.org/spar/fabio#" xmlns:bf="http://www.openlinksw.com/schemas/bif#" xmlns:cito="https://sparontologies.github.io/cito/current/cito.html#" xmlns:org="http://www.w3.org/ns/org#">
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?person_annotation_20270101164631129",
+	"type": "oa:Annotation",
+	"dcterms:created": "2027-01-01T15:46:31.129Z",
+	"dcterms:modified": "2027-01-01T15:46:31.129Z",
+	"dcterms:creator": {
+		"@id": "#anonymous",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Anonymous"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "undefined?person_annotation_20270101164631129#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?person_annotation_20270101164631129#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/div[3]/p/persName/persName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NaturalPerson",
+		"@id": "http://vocab.getty.edu/ulan/500126214",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	},
+	"cwrc:hasCertainty": "cwrc:high"
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?place_annotation_20270101164914185",
+	"type": "oa:Annotation",
+	"dcterms:created": "2027-01-01T15:49:14.185Z",
+	"dcterms:modified": "2027-01-01T15:49:14.185Z",
+	"dcterms:creator": {
+		"@id": "#anonymous",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Anonymous"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "undefined?place_annotation_20270101164914185#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?place_annotation_20270101164914185#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/div[5]/p/placeName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "https://sws.geonames.org/13535571",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	},
+	"cwrc:hasCertainty": "cwrc:high",
+	"cwrc:hasPrecision": "cwrc:highCertainty"
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?place_annotation_20270101174810960",
+	"type": "oa:Annotation",
+	"dcterms:created": "2027-01-01T16:48:10.960Z",
+	"dcterms:modified": "2027-01-01T16:48:10.960Z",
+	"dcterms:creator": {
+		"@id": "#anonymous",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "Anonymous"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "undefined?place_annotation_20270101174810960#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?place_annotation_20270101174810960#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/div[8]/p/placeName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:RealPlace",
+		"@id": "https://sws.geonames.org/7302952",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	},
+	"cwrc:hasCertainty": "cwrc:high",
+	"cwrc:hasPrecision": "cwrc:highCertainty"
+}]]>
+        </rdf:Description>
+      </rdf:RDF></xenoData></teiHeader>
+  <text>
+    <body>
+      <div type="object" xml:id="F3">
+        <head>F3 – Trompette</head>
+
+        <div type="identification">
+          <head>1. Identifiant de l'objet</head>
+          <p>F3</p>
+        </div>
+        <div type="designation">
+          <head>2. Désignation</head>
+          <p>Trompette</p>
+        </div>
+        <div type="person">
+          <head>3. Personnage ou anthroponyme associé</head>
+          <p><persName><persName key="Tutankhamen, King of Egypt" ref="http://vocab.getty.edu/ulan/500126214" cert="high" type="real">Toutankhamon</persName></persName></p>
+        </div>
+        <div type="dating">
+          <head>4. Datation</head>
+          <p>XVIIIe dynastie - règne de Toutankhamon (-1333/-1323)</p>
+        </div>
+        <div type="provenance">
+          <head>5. Provenance</head>
+          <p><placeName key="Tombe de Toutankhamon, KV62" ref="https://sws.geonames.org/13535571" cert="high">Thèbes, Vallée des Rois, tombe KV 62<precision match="@ref" precision="high"/></placeName></p>
+        </div>
+        <div type="materials">
+          <head>6. Matériaux</head>
+          <p>Argent, or, bois</p>
+        </div>
+        <div type="dimensions">
+          <head>7. Dimensions</head>
+          <p>Hauteur : 58,20 cm</p>
+        </div>
+        <div type="repository">
+          <head>8. Lieu de conservation</head>
+          <p><placeName key="Egyptian Museum" ref="https://sws.geonames.org/7302952" cert="high">Egyptian Museum, le Caire<precision match="@ref" precision="high"/></placeName></p>
+        </div>
+        <div type="inventory">
+          <head>9. Numéro d'inventaire</head>
+          <p>JE 62007</p>
+        </div>
+
+        <div type="description">
+          <head>10. Description</head>
+          <p>La trompette se compose d’un bec, d’un tube, d’un pavillon et d’une sourdine. Cette dernière, en bois décoré, était fixée sur le pavillon et sert à modifier la sonorité. Le bec et le pavillon sont recouverts d’or frappé. Tube et pavillon ont été fabriqués séparément et soudés.</p>
+          <p>Le tube est une longue bande d’argent martelée, dont les bordures découpées en languettes carrées s’emboîtent, permettant l’assemblage.</p>
+          <p>Décoration du pavillon par martelage : pétales de fleur de lotus décorées de lignes horizontales et de pointillés, cartouches de Sa-Rê et de Nesout-bity de Toutankhamon et scène représentant Ptah, Rê-Horakhty et Amon-Rê accompagnés de leurs noms et épithètes.</p>
+          <p>Une trompette similaire réalisée en bronze est cataloguée au musée du Caire (JE 62008).</p>
+        </div>
+
+        <div type="inscriptions">
+          <head>11. Inscriptions</head>
+          <div type="register" n="1">
+            <head>Localisation : pavillon, premier registre</head>
+            <p>Translittérations : <mentioned>nb-ḫprw-Rʿ – Twt-ʿnḫ-Jmn ḥqȝ-Iwnw-šmʿ</mentioned></p>
+            <p>Traductions : Rê est le seigneur des transformations (nom de Nesout-bity) – Toutankhamon souverain de la Iounou du sud (nom de Sa-Rê)</p>
+          </div>
+          <div type="register" n="2">
+            <head>Localisation : pavillon, second registre</head>
+            <p>Translittérations (de droite à gauche) : <mentioned>Ptḥ nb mȝʿ – Jmn-Rʿ nswt nTrw - Rʿ-Ḥr-ȝḫty nb pt</mentioned></p>
+            <p>Traductions : Ptah maître de la vérité – Amon-Rê roi des dieux – Rê-Horakhty seigneur du ciel</p>
+          </div>
+        </div>
+
+        <div type="bibliography">
+          <head>12. Bibliographie</head>
+          <listBibl>
+            <bibl>MANNICHE, 1976, p.7-13, pl. V-X.</bibl>
+            <bibl>REEVES 1990, p. 164-165.</bibl>
+            <bibl>WIESE, BRODBECK 2004, p. 330-331.</bibl>
+            <bibl><ref target="https://griffith.ox.ac.uk/gri/carter/175.html">https://griffith.ox.ac.uk/gri/carter/175.html</ref> - consulté le 20/12/2026.</bibl>
+          </listBibl>
+        </div>
+
+        <div type="illustrations">
+          <head>Illustrations de la fiche documentaire</head>
+          <div type="general-view">
+            <head>Vue générale de l'objet et vues associées</head>
+            <figure>
+              <graphic url="images/f3-vues-generales-et-cartouches.jpg"/>
+              <figDesc>Montage photographique comprenant une vue de la trompette et des vues de détail. Crédit visible sur la fiche : The global Egyptian museum.</figDesc>
+            </figure>
+          </div>
+          <div type="decoration">
+            <head>Détails du décor du pavillon</head>
+            <figure>
+              <graphic url="images/f3-detail-pavillon-et-decor.jpg"/>
+              <figDesc>Vues rapprochées du pavillon et de son décor. Crédit visible sur la fiche : Sandro Vannini/Laboratoriorosso.</figDesc>
+            </figure>
+            <figure>
+              <graphic url="images/f3-detail-inscription.jpg"/>
+              <figDesc>Détail photographique d'une inscription portée sur le pavillon.</figDesc>
+            </figure>
+          </div>
+          <div type="inscription-images">
+            <head>Représentations des inscriptions hiéroglyphiques</head>
+            <figure>
+              <graphic url="images/f3-inscription-premier-registre.png"/>
+              <figDesc>Représentation des signes hiéroglyphiques du premier registre du pavillon.</figDesc>
+            </figure>
+            <figure>
+              <graphic url="images/f3-inscription-second-registre.png"/>
+              <figDesc>Représentation des signes hiéroglyphiques du second registre du pavillon.</figDesc>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
